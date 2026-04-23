@@ -27,6 +27,7 @@
 
         <div class="cta">
           <a href="#" role="button">Post a Job</a>
+          <button id="theme-toggle" type="button" aria-pressed="true">Switch to Light</button>
         </div>
       </div>
     </header>
@@ -56,39 +57,24 @@
             <h2>Featured Jobs</h2>
           </header>
 
-          <div class="job-listings">
-            <article>
-              <h3>Frontend Developer</h3>
-              <p><strong>Company:</strong> TechCorp</p>
-              <p><strong>Location:</strong> Remote</p>
-              <p><strong>Salary:</strong> $80,000 - $100,000</p>
-              <a href="#">View Job</a>
-            </article>
+          <div class="job-toolbar" role="search" aria-label="Job Search and Sort">
+            <label for="job-search">Search Jobs</label>
+            <input
+              type="search"
+              id="job-search"
+              placeholder="Search by title, company, or tag"
+            />
 
-            <article>
-              <h3>Backend Developer</h3>
-              <p><strong>Company:</strong> CodeBase Inc.</p>
-              <p><strong>Location:</strong> New York, USA</p>
-              <p><strong>Salary:</strong> $90,000 - $120,000</p>
-              <a href="#">View Job</a>
-            </article>
+            <label for="job-sort">Sort By</label>
+            <select id="job-sort">
+              <option value="postedDate">Newest</option>
+              <option value="salary">Highest Salary</option>
+            </select>
 
-            <article>
-              <h3>Full Stack Developer</h3>
-              <p><strong>Company:</strong> DevSolutions</p>
-              <p><strong>Location:</strong> London, UK</p>
-              <p><strong>Salary:</strong> $85,000 - $110,000</p>
-              <a href="#">View Job</a>
-            </article>
-
-            <article>
-              <h3>Mobile App Developer</h3>
-              <p><strong>Company:</strong> AppWorld</p>
-              <p><strong>Location:</strong> Berlin, Germany</p>
-              <p><strong>Salary:</strong> $75,000 - $95,000</p>
-              <a href="#">View Job</a>
-            </article>
+            <p id="results-count" aria-live="polite">Loading jobs...</p>
           </div>
+
+          <div class="job-listings"></div>
         </div>
       </section>
 
@@ -172,5 +158,9 @@
         <p>&copy; 2026 DevHub. All rights reserved.</p>
       </div>
     </footer>
+
+    <script src="public/js/jobs.js" defer></script>
+    <script src="public/js/search.js" defer></script>
+    <script src="public/js/ui.js" defer></script>
   </body>
 </html>

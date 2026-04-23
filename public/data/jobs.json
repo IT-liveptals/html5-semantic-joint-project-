@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Frontend Engineer",
+    "company": "PixelForge",
+    "location": "Remote",
+    "salary": 145000,
+    "postedDate": "2026-04-21",
+    "tags": ["react", "typescript", "design-systems"]
+  },
+  {
+    "id": 2,
+    "title": "Backend Platform Developer",
+    "company": "CloudNest",
+    "location": "Austin, USA",
+    "salary": 152000,
+    "postedDate": "2026-04-19",
+    "tags": ["nodejs", "microservices", "kafka"]
+  },
+  {
+    "id": 3,
+    "title": "Full Stack JavaScript Developer",
+    "company": "OrbitWare",
+    "location": "Berlin, Germany",
+    "salary": 132000,
+    "postedDate": "2026-04-15",
+    "tags": ["nextjs", "nodejs", "postgres"]
+  },
+  {
+    "id": 4,
+    "title": "Mobile React Native Engineer",
+    "company": "AppLoom",
+    "location": "Lisbon, Portugal",
+    "salary": 118000,
+    "postedDate": "2026-04-16",
+    "tags": ["react-native", "ios", "android"]
+  },
+  {
+    "id": 5,
+    "title": "DevOps Automation Engineer",
+    "company": "StackSprint",
+    "location": "Remote",
+    "salary": 160000,
+    "postedDate": "2026-04-20",
+    "tags": ["aws", "terraform", "ci-cd"]
+  },
+  {
+    "id": 6,
+    "title": "Junior Frontend Developer",
+    "company": "BrightByte",
+    "location": "Lagos, Nigeria",
+    "salary": 68000,
+    "postedDate": "2026-04-10",
+    "tags": ["html", "css", "javascript"]
+  },
+  {
+    "id": 7,
+    "title": "Data Engineer",
+    "company": "MetricMind",
+    "location": "Toronto, Canada",
+    "salary": 141000,
+    "postedDate": "2026-04-11",
+    "tags": ["python", "spark", "etl"]
+  },
+  {
+    "id": 8,
+    "title": "Machine Learning Engineer",
+    "company": "NeuroPeak",
+    "location": "San Francisco, USA",
+    "salary": 178000,
+    "postedDate": "2026-04-22",
+    "tags": ["python", "pytorch", "mlops"]
+  },
+  {
+    "id": 9,
+    "title": "UI Engineer",
+    "company": "CraftedCanvas",
+    "location": "Remote",
+    "salary": 127000,
+    "postedDate": "2026-04-09",
+    "tags": ["accessibility", "css", "animation"]
+  },
+  {
+    "id": 10,
+    "title": "QA Automation Developer",
+    "company": "TestPilot",
+    "location": "Cape Town, South Africa",
+    "salary": 99000,
+    "postedDate": "2026-04-18",
+    "tags": ["playwright", "typescript", "testing"]
+  },
+  {
+    "id": 11,
+    "title": "Security Engineer",
+    "company": "ShieldStack",
+    "location": "Dublin, Ireland",
+    "salary": 169000,
+    "postedDate": "2026-04-17",
+    "tags": ["security", "threat-modeling", "cloud"]
+  },
+  {
+    "id": 12,
+    "title": "Site Reliability Engineer",
+    "company": "UptimeWorks",
+    "location": "Remote",
+    "salary": 171000,
+    "postedDate": "2026-04-12",
+    "tags": ["kubernetes", "observability", "linux"]
+  },
+  {
+    "id": 13,
+    "title": "Product Engineer",
+    "company": "FlowBridge",
+    "location": "London, UK",
+    "salary": 136000,
+    "postedDate": "2026-04-08",
+    "tags": ["vue", "graphql", "ux"]
+  },
+  {
+    "id": 14,
+    "title": "Go Backend Engineer",
+    "company": "LatencyLab",
+    "location": "Warsaw, Poland",
+    "salary": 154000,
+    "postedDate": "2026-04-14",
+    "tags": ["golang", "grpc", "distributed-systems"]
+  },
+  {
+    "id": 15,
+    "title": "Technical Writer (Developer Docs)",
+    "company": "DocuGrid",
+    "location": "Remote",
+    "salary": 92000,
+    "postedDate": "2026-04-07",
+    "tags": ["documentation", "api", "developer-experience"]
+  },
+  {
+    "id": 16,
+    "title": "Angular Frontend Engineer",
+    "company": "Northstar Apps",
+    "location": "Stockholm, Sweden",
+    "salary": 124000,
+    "postedDate": "2026-04-13",
+    "tags": ["angular", "rxjs", "typescript"]
+  },
+  {
+    "id": 17,
+    "title": "Cloud Solutions Architect",
+    "company": "InfraNova",
+    "location": "New York, USA",
+    "salary": 190000,
+    "postedDate": "2026-04-06",
+    "tags": ["aws", "architecture", "leadership"]
+  },
+  {
+    "id": 18,
+    "title": "Python API Developer",
+    "company": "RapidRoute",
+    "location": "Nairobi, Kenya",
+    "salary": 109000,
+    "postedDate": "2026-04-05",
+    "tags": ["python", "fastapi", "rest"]
+  },
+  {
+    "id": 19,
+    "title": "Blockchain Smart Contract Engineer",
+    "company": "ChainWorks",
+    "location": "Remote",
+    "salary": 165000,
+    "postedDate": "2026-04-04",
+    "tags": ["solidity", "web3", "security"]
+  },
+  {
+    "id": 20,
+    "title": "Entry Level Web Developer",
+    "company": "LaunchPad Studio",
+    "location": "Accra, Ghana",
+    "salary": 58000,
+    "postedDate": "2026-04-03",
+    "tags": ["html", "css", "javascript"]
+  }
+]
