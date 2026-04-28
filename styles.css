@@ -35,6 +35,7 @@ section {
     margin-left: 3rem;
     margin-right: 3rem;
 }
+
 #hero {
     padding: 100px 0;
     background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-surface) 100%);
@@ -47,6 +48,7 @@ section {
     color: white;
     margin-bottom: 1rem;
 }
+
 header .container {
     display: flex;
     justify-content: space-between;
@@ -59,6 +61,7 @@ nav ul {
     gap: 2rem;
     list-style: none;
 }
+
 nav a {
     color: var(--color-accent);
     font-weight: 500;
@@ -67,6 +70,7 @@ nav a {
     padding: 0.5rem 1rem;
     text-decoration: none;
 }
+
 nav a:hover {
     color: var(--color-primary);
     background-color: rgba(10, 102, 194, 0.1);
@@ -86,23 +90,32 @@ a:hover {
     nav {
         display: none;
     }
+
     .logo::after {
         content: '☰';
         font-size: 1.5rem;
         cursor: pointer;
     }
 }
+
 .job-listings {
     display: grid;
     gap: 2rem;
     padding: 2rem 0;
 }
+
 @media (min-width: 1025px) {
-    .job-listings { grid-template-columns: repeat(3, 1fr); }
+    .job-listings {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
+
 @media (min-width: 768px) and (max-width: 1024px) {
-    .job-listings { grid-template-columns: repeat(2, 1fr); }
+    .job-listings {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
+
 .job-listings article {
     background: var(--color-surface);
     padding: 2rem;
@@ -229,6 +242,7 @@ a:hover {
         grid-column: 1 / -1;
     }
 }
+
 .developer-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -242,6 +256,7 @@ a:hover {
     padding: 2rem;
     border-radius: 12px;
 }
+
 .developer-list a {
     color: var(--color-accent);
     text-transform: uppercase;
@@ -249,6 +264,7 @@ a:hover {
     letter-spacing: 1px;
     font-weight: bold;
 }
+
 footer {
     background-color: var(--color-surface);
     color: var(--color-text);
@@ -262,6 +278,7 @@ footer .container {
     align-items: center;
     text-align: center;
 }
+
 footer nav {
     margin-bottom: 2rem;
 }
@@ -285,18 +302,21 @@ footer nav ul li a {
 footer nav ul li a:hover {
     color: var(--color-accent);
 }
+
 footer p {
     color: var(--color-text-muted);
     font-size: 0.85rem;
     letter-spacing: 0.5px;
     opacity: 0.8;
 }
+
 .footer-bottom {
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     padding-top: 1rem;
     text-align: center;
-    color:#0A66C2
+    color: #0A66C2
 }
+
 @media (min-width: 768px) {
     footer .container {
         flex-direction: row;
@@ -323,16 +343,18 @@ footer p {
         margin-top: 2rem;
     }
 }
+
 @media (max-width: 767px) {
     footer nav ul {
         flex-direction: column;
         gap: 1.2rem;
     }
-    
+
     footer {
         padding: 3rem 1.5rem;
     }
 }
+
 .contact-form {
     margin: 2rem auto;
     max-width: 300px;
